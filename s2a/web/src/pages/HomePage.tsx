@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, TrendingUp, Cpu, Factory, Code2, Users, Shield,
+  ArrowRight, TrendingUp, Cpu, Factory, Code2,
   Zap, Globe, ChevronRight, ExternalLink, Sparkles, BarChart3,
   Layers, Lightbulb, Mail, MapPin, Phone
 } from 'lucide-react';
@@ -24,15 +24,15 @@ const products = [
   },
   {
     name: 'CyPhyS',
-    tagline: 'Idea to Market. One Platform.',
-    description: 'Full product lifecycle platform — from concept to manufacturing to market. AI-powered pipeline orchestration, self-service templates, and agentic automation.',
+    tagline: 'We build your application. You own it. CyPhyS runs it.',
+    description: 'Full product lifecycle platform, from concept to manufacturing to market. Niwav builds your application on it, you own the code and data, and CyPhyS runs it, with AI-assisted pipelines and agentic automation.',
     category: 'Platform Engineering',
     icon: Cpu,
     color: 'from-blue-600 to-cyan-600',
     bgLight: 'bg-blue-50',
     iconColor: 'text-blue-600',
     borderColor: 'border-blue-200',
-    features: ['Product Lifecycle', 'AI Pipeline Agent', 'Template Marketplace', 'Self-Service'],
+    features: ['Build and run', 'Product Lifecycle', 'AI Pipeline Agent'],
     url: 'https://cyphys.niwav.in',
     status: 'Live',
   },
@@ -57,10 +57,10 @@ const partnerProducts = [
 
 const services = [
   {
-    title: 'Product Engineering',
-    description: 'End-to-end product development — from architecture to deployment. We build scalable SaaS platforms, data pipelines, and AI-powered applications.',
+    title: 'Assisted build on CyPhyS',
+    description: 'We build your product with you on CyPhyS, from software to connected machines to content. You own the code and the data, and CyPhyS runs it.',
     icon: Code2,
-    highlights: ['Full-Stack Development', 'Cloud Architecture', 'AI/ML Integration', 'DevOps & CI/CD'],
+    highlights: ['Fixed-scope packages', 'You own code and data', 'Runs on CyPhyS', 'Hardware, twin and content add-ons'],
   },
   {
     title: 'Technology Consulting',
@@ -68,19 +68,14 @@ const services = [
     icon: Lightbulb,
     highlights: ['Architecture Review', 'Tech Stack Selection', 'AI Strategy', 'Performance Optimization'],
   },
-  {
-    title: 'Platform Partnerships',
-    description: 'We build and maintain technology products for partners under long-term engagement. Your product, our engineering — deployed on our managed infrastructure.',
-    icon: Users,
-    highlights: ['Dedicated Engineering', 'Managed Hosting', 'Ongoing Support', 'Revenue Partnership'],
-  },
 ];
 
-const stats = [
-  { label: 'Products Live', value: '3', icon: Layers },
-  { label: 'AI Models in Production', value: '5+', icon: Sparkles },
-  { label: 'Daily Automated Decisions', value: '500+', icon: BarChart3 },
-  { label: 'Uptime', value: '99.9%', icon: Shield },
+const whatWeBuild = [
+  { title: 'Software', text: 'Your application, built on CyPhyS. SaaS and web apps included. You own the code and data, and CyPhyS runs it.', icon: Code2 },
+  { title: 'fOS and Hardware', text: 'fOS boxes and controller designs that connect your machines to the platform.', icon: Cpu },
+  { title: 'Digital Twin', text: 'A live 3D view of your floor, fed by your own machine data.', icon: Layers },
+  { title: 'ML', text: 'Predictions per asset, such as machine health, trained on your data with your consent.', icon: BarChart3 },
+  { title: 'Studio', text: 'Films and demos made from your own plant, delivered as finished productions.', icon: Sparkles },
 ];
 
 const capabilities = [
@@ -110,6 +105,7 @@ const HomePage = () => {
               <span className="text-xl font-bold text-gray-900 tracking-tight">Niwav</span>
             </Link>
             <div className="hidden md:flex items-center gap-8">
+              <a href="#build" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">What we build</a>
               <a href="#products" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Products</a>
               <a href="#partners" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Partners</a>
               <a href="#services" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Services</a>
@@ -143,33 +139,48 @@ const HomePage = () => {
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed max-w-2xl text-balance">
-              We build AI-powered products, engineer platforms for technology partners,
-              and provide consulting to businesses ready to scale with intelligent automation.
+              Niwav builds your application with you on CyPhyS, with connected machines,
+              digital twins, ML and content. You own what we build, and CyPhyS runs it.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
               <a
-                href="#products"
+                href="#contact"
                 className="inline-flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-xl font-medium hover:bg-gray-800 transition-all shadow-lg shadow-gray-900/10"
               >
-                Explore Products <ArrowRight className="w-4 h-4" />
+                Work with us <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="#services"
+                href="#products"
                 className="inline-flex items-center gap-2 bg-white text-gray-700 px-6 py-3 rounded-xl font-medium border border-gray-200 hover:border-gray-300 hover:bg-gray-50 transition-all"
               >
-                Our Services
+                See CyPhyS
               </a>
             </div>
           </div>
 
-          {/* Stats strip */}
-          <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6">
-            {stats.map((stat) => (
-              <div key={stat.label} className="bg-white/70 backdrop-blur border border-gray-100 rounded-2xl p-5 shadow-sm">
-                <stat.icon className="w-5 h-5 text-gray-400 mb-3" />
-                <p className="text-3xl font-bold text-gray-900">{stat.value}</p>
-                <p className="text-sm text-gray-500 mt-1">{stat.label}</p>
+        </div>
+      </section>
+
+      {/* ──── What we build ──── */}
+      <section id="build" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <p className="text-sm font-semibold text-blue-600 uppercase tracking-widest mb-3">What we build</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">One team, from software to the shop floor</h2>
+            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+              Start with the software. Add your machines, your twin and your story when you are ready.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            {whatWeBuild.map((item) => (
+              <div key={item.title} className="bg-white border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition-all duration-300">
+                <div className="w-11 h-11 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
+                  <item.icon className="w-5 h-5 text-blue-600" />
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">{item.title}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed mb-4">{item.text}</p>
+                <a href="#contact" className="text-sm font-medium text-blue-600 hover:underline">Ask about this</a>
               </div>
             ))}
           </div>
@@ -183,7 +194,7 @@ const HomePage = () => {
             <p className="text-sm font-semibold text-blue-600 uppercase tracking-widest mb-3">Our Products</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Built in-house. Powered by AI.</h2>
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              Products we've conceived, designed, and built from scratch — each solving a real problem with intelligent automation.
+              Products we have built ourselves, each solving a real problem with intelligent automation.
             </p>
           </div>
 
@@ -240,10 +251,10 @@ const HomePage = () => {
       <section id="partners" className="py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <p className="text-sm font-semibold text-emerald-600 uppercase tracking-widest mb-3">Technology Partnerships</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Products built for partners</h2>
+            <p className="text-sm font-semibold text-emerald-600 uppercase tracking-widest mb-3">Case study &middot; Built on CyPhyS</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">The first product built on CyPhyS</h2>
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              We engineer and maintain full products for technology partners — their vision, our execution. Deployed on managed infrastructure with ongoing support.
+              We built and run LeapKnowlogy for LeapLimited on CyPhyS: their vision, our execution, on managed infrastructure with ongoing support.
             </p>
           </div>
 
@@ -288,7 +299,7 @@ const HomePage = () => {
 
           <div className="text-center mt-12">
             <p className="text-gray-500 text-sm">
-              Interested in building your product with us?{' '}
+              Want Niwav to build your application on CyPhyS?{' '}
               <a href="#contact" className="text-blue-600 font-medium hover:underline">Let's talk</a>
             </p>
           </div>
@@ -302,11 +313,11 @@ const HomePage = () => {
             <p className="text-sm font-semibold text-violet-600 uppercase tracking-widest mb-3">Consulting & Services</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">How we work with you</h2>
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              Whether you need a full product built, strategic technology guidance, or a long-term engineering partner — we've done it.
+              Whether you need a product built on CyPhyS or strategic technology guidance, we can help.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {services.map((service) => (
               <div
                 key={service.title}
@@ -356,11 +367,6 @@ const HomePage = () => {
                 <div className="flex items-center gap-2 text-sm text-gray-400">
                   <Zap className="w-4 h-4" />
                   <span>CI/CD Automated</span>
-                </div>
-                <span className="text-gray-700">|</span>
-                <div className="flex items-center gap-2 text-sm text-gray-400">
-                  <Shield className="w-4 h-4" />
-                  <span>SOC-2 Practices</span>
                 </div>
               </div>
             </div>
@@ -435,7 +441,7 @@ const HomePage = () => {
                 <span className="text-lg font-bold text-white">Niwav</span>
               </div>
               <p className="text-sm text-gray-500 leading-relaxed">
-                Technology products, platform engineering, and consulting. Made in India.
+                Products built with you on CyPhyS, and consulting. Made in India.
               </p>
             </div>
 
@@ -453,9 +459,8 @@ const HomePage = () => {
             <div>
               <h4 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">Services</h4>
               <ul className="space-y-2">
-                <li><a href="#services" className="text-sm hover:text-white transition-colors">Product Engineering</a></li>
+                <li><a href="#services" className="text-sm hover:text-white transition-colors">Assisted build on CyPhyS</a></li>
                 <li><a href="#services" className="text-sm hover:text-white transition-colors">Technology Consulting</a></li>
-                <li><a href="#services" className="text-sm hover:text-white transition-colors">Platform Partnerships</a></li>
               </ul>
             </div>
 
