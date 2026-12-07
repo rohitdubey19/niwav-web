@@ -25,7 +25,7 @@ const products = [
   {
     name: 'CyPhyS',
     tagline: 'Idea to Market. One Platform.',
-    description: 'Full product lifecycle platform — from concept to manufacturing to market. AI-powered pipeline orchestration, self-service templates, and agentic automation. We build your product on it, you own it, and CyPhyS runs it.',
+    description: 'Full product lifecycle platform — from concept to manufacturing to market. AI-powered pipeline orchestration, self-service templates, and agentic automation. We build your product on it, you own it, and CyPhyS runs it: software, connected machines (fOS and hardware), digital twins, ML and content productions from one team.',
     category: 'Platform Engineering',
     icon: Cpu,
     color: 'from-blue-600 to-cyan-600',
@@ -288,7 +288,7 @@ const HomePage = () => {
 
           <div className="text-center mt-12">
             <p className="text-gray-500 text-sm">
-              Want Niwav to build your product on CyPhyS?{' '}
+              Want Niwav to build your product, software to machines to content, on CyPhyS?{' '}
               <a href="#contact" className="text-blue-600 font-medium hover:underline">Let's talk</a>
             </p>
           </div>
