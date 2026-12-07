@@ -24,8 +24,8 @@ const products = [
   },
   {
     name: 'CyPhyS',
-    tagline: 'We build your SaaS. You own it. CyPhyS runs it.',
-    description: 'Full product lifecycle platform, from concept to manufacturing to market. Niwav builds your product on it, you own the code and data, and CyPhyS runs it, with AI-assisted pipelines and agentic automation.',
+    tagline: 'We build your application. You own it. CyPhyS runs it.',
+    description: 'Full product lifecycle platform, from concept to manufacturing to market. Niwav builds your application on it, you own the code and data, and CyPhyS runs it, with AI-assisted pipelines and agentic automation.',
     category: 'Platform Engineering',
     icon: Cpu,
     color: 'from-blue-600 to-cyan-600',
@@ -71,7 +71,7 @@ const services = [
 ];
 
 const whatWeBuild = [
-  { title: 'Software', text: 'Your SaaS, built on CyPhyS. You own the code and data, and CyPhyS runs it.', icon: Code2 },
+  { title: 'Software', text: 'Your application, built on CyPhyS. SaaS and web apps included. You own the code and data, and CyPhyS runs it.', icon: Code2 },
   { title: 'fOS and Hardware', text: 'fOS boxes and controller designs that connect your machines to the platform.', icon: Cpu },
   { title: 'Digital Twin', text: 'A live 3D view of your floor, fed by your own machine data.', icon: Layers },
   { title: 'ML', text: 'Predictions per asset, such as machine health, trained on your data with your consent.', icon: BarChart3 },
@@ -139,7 +139,7 @@ const HomePage = () => {
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed max-w-2xl text-balance">
-              Niwav builds products with you on CyPhyS: software, connected machines,
+              Niwav builds your application with you on CyPhyS, with connected machines,
               digital twins, ML and content. You own what we build, and CyPhyS runs it.
             </p>
 
@@ -299,7 +299,7 @@ const HomePage = () => {
 
           <div className="text-center mt-12">
             <p className="text-gray-500 text-sm">
-              Want Niwav to build your product on CyPhyS?{' '}
+              Want Niwav to build your application on CyPhyS?{' '}
               <a href="#contact" className="text-blue-600 font-medium hover:underline">Let's talk</a>
             </p>
           </div>
