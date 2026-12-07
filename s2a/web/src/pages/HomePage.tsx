@@ -25,7 +25,7 @@ const products = [
   {
     name: 'CyPhyS',
     tagline: 'Idea to Market. One Platform.',
-    description: 'Full product lifecycle platform — from concept to manufacturing to market. AI-powered pipeline orchestration, self-service templates, and agentic automation.',
+    description: 'Full product lifecycle platform — from concept to manufacturing to market. AI-powered pipeline orchestration, self-service templates, and agentic automation. Build it yourself, or build it with Niwav.',
     category: 'Platform Engineering',
     icon: Cpu,
     color: 'from-blue-600 to-cyan-600',
@@ -58,7 +58,7 @@ const partnerProducts = [
 const services = [
   {
     title: 'Product Engineering',
-    description: 'End-to-end product development — from architecture to deployment. We build scalable SaaS platforms, data pipelines, and AI-powered applications.',
+    description: 'End-to-end product development — from architecture to deployment, on CyPhyS or your own stack. We build scalable SaaS platforms, data pipelines, and AI-powered applications.',
     icon: Code2,
     highlights: ['Full-Stack Development', 'Cloud Architecture', 'AI/ML Integration', 'DevOps & CI/CD'],
   },
@@ -240,10 +240,10 @@ const HomePage = () => {
       <section id="partners" className="py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <p className="text-sm font-semibold text-emerald-600 uppercase tracking-widest mb-3">Technology Partnerships</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Products built for partners</h2>
+            <p className="text-sm font-semibold text-emerald-600 uppercase tracking-widest mb-3">Technology Partnerships &middot; Built on CyPhyS</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">The first product built on CyPhyS</h2>
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              We engineer and maintain full products for technology partners — their vision, our execution. Deployed on managed infrastructure with ongoing support.
+              We engineer and maintain full products for technology partners on the CyPhyS platform — their vision, our execution. Deployed on managed infrastructure with ongoing support. LeapKnowlogy is the first.
             </p>
           </div>
 
@@ -288,7 +288,7 @@ const HomePage = () => {
 
           <div className="text-center mt-12">
             <p className="text-gray-500 text-sm">
-              Interested in building your product with us?{' '}
+              Want to build your product on CyPhyS, with Niwav's help?{' '}
               <a href="#contact" className="text-blue-600 font-medium hover:underline">Let's talk</a>
             </p>
           </div>
