@@ -55,6 +55,27 @@ const partnerProducts = [
   },
 ];
 
+const layers = [
+  {
+    name: 'Build',
+    icon: Code2,
+    text: 'Your software product, built on CyPhyS. You own the code and the data, and CyPhyS runs it.',
+    items: ['SaaS and web applications', 'Data pipelines and AI features'],
+  },
+  {
+    name: 'Connect',
+    icon: Cpu,
+    text: 'Link your plant or product to the software, so it works from real machine data.',
+    items: ['fOS edge software', 'Hardware and sensors', 'Machine-health ML', 'Digital twin of your floor'],
+  },
+  {
+    name: 'Show',
+    icon: Sparkles,
+    text: 'Demos and films made from your own plant, ready for your website and sales.',
+    items: ['Studio productions', 'Consistent characters and brand packs'],
+  },
+];
+
 const services = [
   {
     title: 'Product Engineering',
@@ -291,6 +312,43 @@ const HomePage = () => {
               Want Niwav to build your product, software to machines to content, on CyPhyS?{' '}
               <a href="#contact" className="text-blue-600 font-medium hover:underline">Let's talk</a>
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ──── What we build ──── */}
+      <section id="offer" className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <p className="text-sm font-semibold text-blue-600 uppercase tracking-widest mb-3">What we build</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Software, machines and content from one team</h2>
+            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+              Start with one layer and add the others when you need them. All of it runs on CyPhyS.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {layers.map((layer) => (
+              <div key={layer.name} className="bg-white border border-gray-200 rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
+                <div className="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6">
+                  <layer.icon className="w-6 h-6 text-blue-600" />
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-3">{layer.name}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed mb-6">{layer.text}</p>
+                <ul className="space-y-2">
+                  {layer.items.map((item) => (
+                    <li key={item} className="flex items-center gap-2 text-sm text-gray-700">
+                      <ChevronRight className="w-3.5 h-3.5 text-blue-500 shrink-0" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <a href="#contact" className="text-blue-600 font-medium hover:underline">Tell us what you want to build</a>
           </div>
         </div>
       </section>
