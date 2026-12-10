@@ -1,29 +1,20 @@
-ai_context:
-  stages:
-    s2a: 'Built the /lab5 test page (spec niwav-web.page.site.lab5): new component
-      s2a/web/src/pages/Lab5Page.tsx and a /lab5 route in s2a/web/src/main.tsx (heading
-      "Lab 5", line "This page was built in a resumed workspace that started clean.",
-      build date, "Back to Lab 4" link). Committed locally as a single 2-file commit
-      (46a53dc). BLOCKED on push: git push to feature/user-01-niwav is rejected as
-      non-fast-forward (remote branch is ahead of local), and update_from_develop
-      fails because the repo has no develop ref. open_pr refuses until the commit
-      is pushed. Needs the feature branch reconciled/rebased against origin before
-      the PR can be opened.'
-dev:
-  web:
-    command:
-    - sh
-    - /opt/cyphys/dev-web-startup.sh
-    image: node:20-alpine
-    mounts:
-    - dest: /app
-      src: s2a/web
-    working_dir: /app
+# CyPhyS project manifest: what a CyPhyS dev instance runs for this repo.
+# One service, the Vite dev server on s2a/web. No database: the site has none.
 project:
-  architecture: saas
   name: niwav-web
+  architecture: saas
+
 services:
   web:
+    port_offset: 0
     internal_port: 80
     is_ui: true
-    port_offset: 0
+
+dev:
+  web:
+    image: node:20-alpine
+    working_dir: /app
+    mounts:
+      - src: s2a/web
+        dest: /app
+    command: ["sh", "/opt/cyphys/dev-web-startup.sh"]
