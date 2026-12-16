@@ -2,18 +2,16 @@ import { Link } from 'react-router-dom';
 import { ArrowLeft, Cpu, ScanLine, ShieldCheck, Gauge, GraduationCap, Mail } from 'lucide-react';
 
 /*
- * DFT consulting page.
- * DRAFT: every line marked PLACEHOLDER waits for Rohit's own wording.
+ * DFT consulting page. First version published on Rohit's go (16 Dec 2026);
+ * career detail and engagement shapes to be added in his own words later.
  * Public site: no client names, engagement details or material from the private Niwav repo.
  */
 
-const PLACEHOLDER = 'bg-amber-50 border border-dashed border-amber-300 text-amber-800';
-
 const areas = [
-  { title: 'Scan and ATPG', text: 'PLACEHOLDER: scan architecture, insertion and pattern generation.', icon: ScanLine },
-  { title: 'Memory and logic BIST', text: 'PLACEHOLDER: MBIST and LBIST planning, insertion and sign-off.', icon: Cpu },
-  { title: 'Boundary scan and test access', text: 'PLACEHOLDER: JTAG / IEEE 1149.1 and 1687 test access.', icon: ShieldCheck },
-  { title: 'Test cost and silicon bring-up', text: 'PLACEHOLDER: compression, test time, yield and first-silicon debug.', icon: Gauge },
+  { title: 'Scan and ATPG', text: 'Scan architecture, insertion and pattern generation.', icon: ScanLine },
+  { title: 'Memory and logic BIST', text: 'MBIST and LBIST planning, insertion and sign-off.', icon: Cpu },
+  { title: 'Boundary scan and test access', text: 'JTAG (IEEE 1149.1) and IEEE 1687 test access.', icon: ShieldCheck },
+  { title: 'Test cost and silicon bring-up', text: 'Compression, test time, yield and first-silicon debug.', icon: Gauge },
 ];
 
 const ConsultingPage = () => (
@@ -46,7 +44,7 @@ const ConsultingPage = () => (
                 <a.icon className="w-5 h-5 text-violet-600" />
               </div>
               <h3 className="font-bold text-gray-900 mb-2">{a.title}</h3>
-              <p className={`text-sm rounded-lg px-3 py-2 ${PLACEHOLDER}`}>{a.text}</p>
+              <p className="text-sm text-gray-600">{a.text}</p>
             </div>
           ))}
         </div>
@@ -59,21 +57,9 @@ const ConsultingPage = () => (
           </div>
           <div className="flex-1">
             <h2 className="text-2xl font-bold text-gray-900 mb-2">Rohit Dubey, founder</h2>
-            <p className="text-gray-600 mb-4">25 years in design for test at Intel and STMicroelectronics.</p>
-            <div className={`text-sm rounded-lg px-4 py-3 space-y-1 ${PLACEHOLDER}`}>
-              <p>PLACEHOLDER: career summary in Rohit's words (roles, product generations, what he led).</p>
-              <p>PLACEHOLDER: patents, papers or talks he wants listed.</p>
-              <p>PLACEHOLDER: LinkedIn or profile link, if wanted.</p>
-            </div>
+            <p className="text-gray-600">25 years in design for test at Intel and STMicroelectronics.</p>
           </div>
         </div>
-      </section>
-
-      <section className="py-16 border-t border-gray-100">
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">How an engagement works</h2>
-        <p className={`text-sm rounded-lg px-4 py-3 ${PLACEHOLDER}`}>
-          PLACEHOLDER: engagement shapes (review, embedded support, training) and how to start.
-        </p>
       </section>
 
       <section className="py-16 border-t border-gray-100 text-center">
