@@ -24,15 +24,15 @@ const products = [
   },
   {
     name: 'CyPhyS',
-    tagline: 'We build your application. You own it. CyPhyS runs it.',
-    description: 'Full product lifecycle platform, from concept to manufacturing to market. Niwav builds your application on it, you own the code and data, and CyPhyS runs it, with AI-assisted pipelines and agentic automation.',
-    category: 'Platform Engineering',
+    tagline: 'The engine behind Niwav\'s work',
+    description: 'Our own engineering platform, from concept to manufacturing to market. Niwav uses it to build and run what we deliver to clients, with AI-assisted pipelines. You own the code and data we build for you.',
+    category: 'Our engine',
     icon: Cpu,
     color: 'from-blue-600 to-cyan-600',
     bgLight: 'bg-blue-50',
     iconColor: 'text-blue-600',
     borderColor: 'border-blue-200',
-    features: ['Build and run', 'Product Lifecycle', 'AI Pipeline Agent'],
+    features: ['Build and run', 'Product Lifecycle', 'AI-assisted pipelines'],
     url: 'https://cyphys.niwav.in',
     status: 'Live',
   },
@@ -139,8 +139,9 @@ const HomePage = () => {
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed max-w-2xl text-balance">
-              Niwav builds your application with you on CyPhyS, with connected machines,
-              digital twins, ML and content. You own what we build, and CyPhyS runs it.
+              Niwav delivers factory films, digital twins with connected machines, and
+              assisted builds. You own what we build, and it is built and run on CyPhyS,
+              our own engineering platform.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -151,10 +152,10 @@ const HomePage = () => {
                 Work with us <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="#products"
+                href="#build"
                 className="inline-flex items-center gap-2 bg-white text-gray-700 px-6 py-3 rounded-xl font-medium border border-gray-200 hover:border-gray-300 hover:bg-gray-50 transition-all"
               >
-                See CyPhyS
+                What we build
               </a>
             </div>
           </div>
@@ -252,9 +253,9 @@ const HomePage = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <p className="text-sm font-semibold text-emerald-600 uppercase tracking-widest mb-3">Case study &middot; Built on CyPhyS</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">The first product built on CyPhyS</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">The first product we built on CyPhyS</h2>
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              We built and run LeapKnowlogy for LeapLimited on CyPhyS: their vision, our execution, on managed infrastructure with ongoing support.
+              We built and run LeapKnowlogy for LeapLimited on CyPhyS, on managed infrastructure with ongoing support. LeapLimited is a company co-founded by Niwav's founder.
             </p>
           </div>
 
@@ -299,7 +300,7 @@ const HomePage = () => {
 
           <div className="text-center mt-12">
             <p className="text-gray-500 text-sm">
-              Want Niwav to build your application on CyPhyS?{' '}
+              Want Niwav to build something for you?{' '}
               <a href="#contact" className="text-blue-600 font-medium hover:underline">Let's talk</a>
             </p>
           </div>
@@ -313,7 +314,7 @@ const HomePage = () => {
             <p className="text-sm font-semibold text-violet-600 uppercase tracking-widest mb-3">Consulting & Services</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">How we work with you</h2>
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              Whether you need a product built on CyPhyS or strategic technology guidance, we can help.
+              Whether you need a film, a digital twin, a product built, or strategic technology guidance, we can help.
             </p>
           </div>
 
