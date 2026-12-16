@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import HomePage from './pages/HomePage'
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage'
 import TermsOfServicePage from './pages/TermsOfServicePage'
+import ConsultingPage from './pages/ConsultingPage'
 import LabPage from './pages/LabPage'
 import Lab2Page from './pages/Lab2Page'
 import Lab3Page from './pages/Lab3Page'
@@ -18,6 +19,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
         <Route path="/" element={<HomePage />} />
         <Route path="/privacy" element={<PrivacyPolicyPage />} />
         <Route path="/terms" element={<TermsOfServicePage />} />
+        <Route path="/consulting" element={<ConsultingPage />} />
         <Route path="/lab" element={<LabPage />} />
         <Route path="/lab2" element={<Lab2Page />} />
         <Route path="/lab3" element={<Lab3Page />} />

@@ -63,10 +63,11 @@ const services = [
     highlights: ['Fixed-scope packages', 'You own code and data', 'Runs on CyPhyS', 'Hardware, twin and content add-ons'],
   },
   {
-    title: 'Technology Consulting',
-    description: 'Strategic technology guidance for businesses looking to modernize, scale, or build new digital capabilities. Deep expertise in fintech, manufacturing, and IoT.',
+    title: 'Semiconductor DFT consulting',
+    description: 'Design-for-test guidance for chip teams, from test architecture to silicon bring-up, backed by 25 years at Intel and STMicroelectronics.',
     icon: Lightbulb,
-    highlights: ['Architecture Review', 'Tech Stack Selection', 'AI Strategy', 'Performance Optimization'],
+    highlights: ['Scan and ATPG', 'Memory and logic BIST', 'Boundary scan and test access', 'Test cost and bring-up'],
+    link: '/consulting',
   },
 ];
 
@@ -108,7 +109,7 @@ const HomePage = () => {
               <a href="#build" className="text-sm text-gray-300 hover:text-white transition-colors">What we build</a>
               <a href="#products" className="text-sm text-gray-300 hover:text-white transition-colors">Products</a>
               <a href="#partners" className="text-sm text-gray-300 hover:text-white transition-colors">Case study</a>
-              <a href="#services" className="text-sm text-gray-300 hover:text-white transition-colors">Consulting</a>
+              <Link to="/consulting" className="text-sm text-gray-300 hover:text-white transition-colors">Consulting</Link>
               <a href="#contact" className="text-sm font-medium text-gray-900 bg-white hover:bg-gray-100 px-4 py-2 rounded-lg transition-colors">
                 Get in Touch
               </a>
@@ -337,6 +338,11 @@ const HomePage = () => {
                     </li>
                   ))}
                 </ul>
+                {'link' in service && service.link && (
+                  <Link to={service.link} className="inline-block mt-6 text-sm font-medium text-violet-600 hover:underline">
+                    More about consulting
+                  </Link>
+                )}
               </div>
             ))}
           </div>
