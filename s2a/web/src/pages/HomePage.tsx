@@ -95,21 +95,21 @@ const HomePage = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* ──── Navigation ──── */}
-      <nav className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100">
+      <nav className="fixed top-0 w-full z-50 bg-slate-900/85 backdrop-blur-xl border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link to="/" className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-700 to-violet-600 flex items-center justify-center">
                 <span className="text-white font-bold text-lg">N</span>
               </div>
-              <span className="text-xl font-bold text-gray-900 tracking-tight">Niwav</span>
+              <span className="text-xl font-bold text-white tracking-tight">Niwav</span>
             </Link>
             <div className="hidden md:flex items-center gap-8">
-              <a href="#build" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">What we build</a>
-              <a href="#products" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Products</a>
-              <a href="#partners" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Partners</a>
-              <a href="#services" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">Services</a>
-              <a href="#contact" className="text-sm font-medium text-white bg-gray-900 hover:bg-gray-800 px-4 py-2 rounded-lg transition-colors">
+              <a href="#build" className="text-sm text-gray-300 hover:text-white transition-colors">What we build</a>
+              <a href="#products" className="text-sm text-gray-300 hover:text-white transition-colors">Products</a>
+              <a href="#partners" className="text-sm text-gray-300 hover:text-white transition-colors">Case study</a>
+              <a href="#services" className="text-sm text-gray-300 hover:text-white transition-colors">Consulting</a>
+              <a href="#contact" className="text-sm font-medium text-gray-900 bg-white hover:bg-gray-100 px-4 py-2 rounded-lg transition-colors">
                 Get in Touch
               </a>
             </div>
@@ -118,42 +118,42 @@ const HomePage = () => {
       </nav>
 
       {/* ──── Hero ──── */}
-      <section className="relative pt-32 pb-20 overflow-hidden">
+      <section className="relative pt-32 pb-20 overflow-hidden bg-slate-900">
         {/* Background gradient */}
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/40 to-violet-50/30" />
-        <div className="absolute top-20 right-0 w-[600px] h-[600px] bg-gradient-to-bl from-blue-100/40 to-violet-100/30 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-emerald-100/30 to-cyan-100/20 rounded-full blur-3xl" />
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950" />
+        <div className="absolute top-20 right-0 w-[600px] h-[600px] bg-gradient-to-bl from-blue-500/10 to-violet-500/10 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-emerald-500/5 to-cyan-500/5 rounded-full blur-3xl" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 bg-white border border-gray-200 rounded-full px-4 py-1.5 mb-6 shadow-sm">
+            <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
-              <span className="text-sm text-gray-600">Proprietorship based in India · incorporation in progress</span>
+              <span className="text-sm text-gray-300">Proprietorship based in India · incorporation in progress</span>
             </div>
 
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-gray-900 tracking-tight leading-[1.1]">
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
               Technology that{' '}
-              <span className="bg-gradient-to-r from-blue-700 via-violet-600 to-purple-600 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-blue-400 via-violet-400 to-purple-400 bg-clip-text text-transparent">
                 builds products
               </span>
             </h1>
 
-            <p className="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed max-w-2xl text-balance">
-              Niwav delivers factory films, digital twins with connected machines, and
-              assisted builds. You own what we build, and it is built and run on CyPhyS,
+            <p className="mt-6 text-lg sm:text-xl text-gray-300 leading-relaxed max-w-2xl text-balance">
+              Niwav connects the machines you already have, shows you where they lose hours,
+              and builds the software around it. You own what we build, and it runs on CyPhyS,
               our own engineering platform.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-xl font-medium hover:bg-gray-800 transition-all shadow-lg shadow-gray-900/10"
+                className="inline-flex items-center gap-2 bg-white text-gray-900 px-6 py-3 rounded-xl font-medium hover:bg-gray-100 transition-all shadow-lg shadow-black/20"
               >
                 Work with us <ArrowRight className="w-4 h-4" />
               </a>
               <a
                 href="#build"
-                className="inline-flex items-center gap-2 bg-white text-gray-700 px-6 py-3 rounded-xl font-medium border border-gray-200 hover:border-gray-300 hover:bg-gray-50 transition-all"
+                className="inline-flex items-center gap-2 bg-transparent text-white px-6 py-3 rounded-xl font-medium border border-white/20 hover:border-white/40 hover:bg-white/5 transition-all"
               >
                 What we build
               </a>
