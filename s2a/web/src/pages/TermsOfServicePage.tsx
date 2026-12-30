@@ -31,7 +31,7 @@ const TermsOfServicePage = () => {
               <ul className="list-disc pl-6 space-y-1">
                 <li><strong>Technology products:</strong> FinAsor (AI algo trading), CyPhyS (product lifecycle platform)</li>
                 <li><strong>Technology partner products:</strong> Products built and maintained for partner companies</li>
-                <li><strong>Consulting services:</strong> Product engineering, technology strategy, platform architecture</li>
+                <li><strong>Consulting services:</strong> Product engineering, technology strategy, platform architecture. Silicon test, design-for-test and debug consulting</li>
               </ul>
               <p className="text-gray-600 mt-2">Individual products are governed by their own terms of service, available on their respective platforms.</p>
             </section>
@@ -64,7 +64,7 @@ const TermsOfServicePage = () => {
               <p>For consulting and service engagements:</p>
               <ul className="list-disc pl-6 space-y-1">
                 <li>Scope, timeline, and deliverables are defined in a signed Statement of Work (SOW)</li>
-                <li>Payment terms are per the SOW; standard is 50% advance, 50% on delivery</li>
+                <li>Payment terms are set in the signed Statement of Work.</li>
                 <li>Either party may terminate with 30 days written notice</li>
                 <li>Work product ownership is defined in the SOW (typically client-owned)</li>
                 <li>Niwav retains the right to reuse non-proprietary tools, frameworks, and methods developed during engagements</li>
