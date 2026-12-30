@@ -1,7 +1,10 @@
 import { Link } from 'react-router-dom';
+import pageMeta from '../pageMeta.json';
+import { usePageTitle } from '../usePageTitle';
 import { FileText, ArrowLeft } from 'lucide-react';
 
 const TermsOfServicePage = () => {
+  usePageTitle(pageMeta.terms.title);
   return (
     <div className="min-h-screen bg-gray-50 py-12">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -14,7 +17,7 @@ const TermsOfServicePage = () => {
             <FileText className="w-8 h-8 text-violet-600" />
             <h1 className="text-3xl font-bold text-gray-900">Terms of Service</h1>
           </div>
-          <p className="text-sm text-gray-500 mb-8">Last updated: October 23, 2026</p>
+          <p className="text-sm text-gray-500 mb-8">Last updated: December 30, 2026</p>
 
           <div className="prose prose-gray max-w-none text-sm leading-relaxed space-y-6">
             <section>
@@ -24,7 +27,7 @@ const TermsOfServicePage = () => {
 
             <section>
               <h2 className="text-lg font-semibold text-gray-900 mt-6 mb-3">2. About Niwav</h2>
-              <p>Niwav is a proprietorship based in India, offering the services below. Its incorporation as a private limited company is in progress.</p>
+              <p>Niwav is a sole proprietorship based in India, offering the services below.</p>
               <ul className="list-disc pl-6 space-y-1">
                 <li><strong>Technology products:</strong> FinAsor (AI algo trading), CyPhyS (product lifecycle platform)</li>
                 <li><strong>Technology partner products:</strong> Products built and maintained for partner companies</li>

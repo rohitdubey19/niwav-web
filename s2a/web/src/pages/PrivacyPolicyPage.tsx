@@ -1,7 +1,10 @@
 import { Link } from 'react-router-dom';
+import pageMeta from '../pageMeta.json';
+import { usePageTitle } from '../usePageTitle';
 import { Shield, ArrowLeft } from 'lucide-react';
 
 const PrivacyPolicyPage = () => {
+  usePageTitle(pageMeta.privacy.title);
   return (
     <div className="min-h-screen bg-gray-50 py-12">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -14,12 +17,12 @@ const PrivacyPolicyPage = () => {
             <Shield className="w-8 h-8 text-blue-600" />
             <h1 className="text-3xl font-bold text-gray-900">Privacy Policy</h1>
           </div>
-          <p className="text-sm text-gray-500 mb-8">Last updated: October 23, 2026</p>
+          <p className="text-sm text-gray-500 mb-8">Last updated: December 30, 2026</p>
 
           <div className="prose prose-gray max-w-none text-sm leading-relaxed space-y-6">
             <section>
               <h2 className="text-lg font-semibold text-gray-900 mt-6 mb-3">1. Introduction</h2>
-              <p>Niwav ("we", "us", "our") is a proprietorship based in India; its incorporation as a private limited company is in progress. This Privacy Policy explains how we collect, use, and protect your personal information when you visit niwav.in or use any of our products and services.</p>
+              <p>Niwav ("we", "us", "our") is a sole proprietorship based in India. This Privacy Policy explains how we collect, use, and protect your personal information when you visit niwav.in or use any of our products and services.</p>
               <p>We comply with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (DPDPA) of India.</p>
             </section>
 
