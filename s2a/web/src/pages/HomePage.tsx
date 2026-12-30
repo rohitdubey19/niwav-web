@@ -64,7 +64,7 @@ const services = [
   },
   {
     title: 'Semiconductor DFT consulting',
-    description: 'Design-for-test guidance for chip teams, from test architecture to silicon bring-up, backed by 25 years at Intel and STMicroelectronics.',
+    description: 'Design-for-test guidance for chip teams, from test architecture to silicon bring-up, backed by 25+ years in semiconductor test and debug, including nearly 19 at Intel.',
     icon: Lightbulb,
     highlights: ['Scan and ATPG', 'Memory and logic BIST', 'Boundary scan and test access', 'Test cost and bring-up'],
     link: '/consulting',
@@ -75,7 +75,7 @@ const whatWeBuild = [
   { title: 'Software', text: 'Your application, built on CyPhyS. SaaS and web apps included. You own the code and data, and CyPhyS runs it.', icon: Code2 },
   { title: 'fOS and Hardware', text: 'fOS boxes and controller designs that connect your machines to the platform.', icon: Cpu },
   { title: 'Digital Twin', text: 'A live 3D view of your floor, fed by your own machine data.', icon: Layers },
-  { title: 'ML', text: 'Predictions per asset, such as machine health, trained on your data with your consent.', icon: BarChart3 },
+  { title: 'ML', text: 'Running-hours forecasts, now in trial, trained on your data with your consent.', icon: BarChart3 },
   { title: 'Studio', text: 'Films and demos made from your own plant, delivered as finished productions.', icon: Sparkles },
 ];
 
@@ -129,7 +129,7 @@ const HomePage = () => {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
-              <span className="text-sm text-gray-300">Proprietorship based in India · incorporation in progress</span>
+              <span className="text-sm text-gray-300">Sole proprietorship based in India</span>
             </div>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
@@ -256,7 +256,7 @@ const HomePage = () => {
             <p className="text-sm font-semibold text-emerald-600 uppercase tracking-widest mb-3">Case study &middot; Built on CyPhyS</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">The first product we built on CyPhyS</h2>
             <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              We built and run LeapKnowlogy for LeapLimited on CyPhyS, on managed infrastructure with ongoing support. LeapLimited is a company co-founded by Niwav's founder.
+              We built and run LeapKnowlogy for LeapLimited on CyPhyS, on managed infrastructure with ongoing support. Niwav's founder is also a founder director of LeapLimited.
             </p>
           </div>
 
@@ -487,7 +487,7 @@ const HomePage = () => {
               &copy; {new Date().getFullYear()} Niwav. All rights reserved.
             </p>
             <p className="text-xs text-gray-600">
-              Proprietorship (incorporation as a private limited company in progress) &middot; India
+              Sole proprietorship based in India
             </p>
           </div>
         </div>
